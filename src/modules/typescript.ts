@@ -40,7 +40,7 @@ export function typescript(options: TypeScriptOptions = {}): FlatConfig[] {
     sourceType: 'module',
     ecmaVersion: 'latest',
     ecmaFeatures: { jsx: true },
-    warnOnUnsupportedTypeScriptVersion: true,
+    onUnsupportedTypeScriptVersion: 'warn',
     tsconfigRootDir,
     ...typeAware && {
       projectService: {
