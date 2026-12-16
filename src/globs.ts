@@ -9,6 +9,7 @@ export const GlobJsonc = '**/*.jsonc';
 export const GlobJson5 = '**/*.json5';
 export const GlobMarkdown = '**/*.md';
 export const GlobCSS = '**/*.{c,le,sc,pc,postc}ss';
+export const GlobCSSStandard = '**/*.css';
 export const GlobHTML = '**/*.htm?(l)';
 export const GlobStories = `**/*.stories.${GlobSourceExt}`;
 export const GlobTests = [

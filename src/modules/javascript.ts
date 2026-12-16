@@ -7,6 +7,7 @@ import pluginPerfectionist from 'eslint-plugin-perfectionist';
 import pluginRegExp from 'eslint-plugin-regexp';
 import pluginUnicorn from 'eslint-plugin-unicorn';
 import globals from 'globals';
+import { GlobSource } from '../globs';
 
 type GlobalsType = Record<string, boolean | 'off' | 'readonly' | 'readable' | 'writable' | 'writeable'>;
 
@@ -40,6 +41,7 @@ export function javascript(options: JavaScriptOptions = {}): FlatConfig[] {
   return [
     {
       name: 'silvecor/javascript/base',
+      files: [GlobSource],
       languageOptions: {
         ecmaVersion: 'latest',
         globals: {
@@ -142,6 +144,7 @@ export function javascript(options: JavaScriptOptions = {}): FlatConfig[] {
     },
     {
       name: 'silvecor/javascript/extra',
+      files: [GlobSource],
       plugins: {
         unicorn: pluginUnicorn,
         e18e: pluginE18e,
@@ -234,6 +237,7 @@ export function javascript(options: JavaScriptOptions = {}): FlatConfig[] {
     },
     {
       name: 'silvecor/javascript/style',
+      files: [GlobSource],
       plugins: {
         perfectionist: pluginPerfectionist,
         style: pluginStylistic,
@@ -338,6 +342,7 @@ export function javascript(options: JavaScriptOptions = {}): FlatConfig[] {
     },
     {
       name: 'silvecor/javascript/regexp',
+      files: [GlobSource],
       plugins: {
         regexp: pluginRegExp,
       },

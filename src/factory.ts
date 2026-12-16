@@ -2,6 +2,7 @@ import type { FlatConfig } from './types';
 import { FlatConfigComposer } from 'eslint-flat-config-utils';
 import {
   commands,
+  css,
   format,
   type FormatOptions,
   ignores,
@@ -64,6 +65,7 @@ export function silvecor(options: FactoryOptions = {}): FlatConfigComposer {
     configs.push(vitest());
   }
   configs.push(
+    css(),
     json(),
     yaml(),
     toml(),

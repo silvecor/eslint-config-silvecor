@@ -39,6 +39,7 @@
   "dependencies": {
     "@e18e/eslint-plugin": "^0.8.1",
     "@eslint-react/eslint-plugin": "^5.30.8",
+    "@eslint/css": "^2.0.1",
     "@next/eslint-plugin-next": "^16.4.6",
     "@stylistic/eslint-plugin": "^6.1.0",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
@@ -46,6 +47,7 @@
     "@vitest/eslint-plugin": "^1.6.28",
     "defu": "^6.1.7",
     "eslint-config-flat-gitignore": "^2.4.0",
+    "eslint-cssicorn": "^0.3.0",
     "eslint-flat-config-utils": "^3.2.0",
     "eslint-plugin-command": "^3.5.3",
     "eslint-plugin-de-morgan": "^2.3.0",
