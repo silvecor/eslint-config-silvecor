@@ -1,7 +1,7 @@
 {
   "name": "eslint-config-silvecor",
   "type": "module",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "silvecor's ESLint config",
   "author": "Sylvan Lin <me@silvecor.dev>",
   "license": "MIT",
