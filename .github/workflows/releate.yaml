@@ -17,17 +17,10 @@ jobs:
           fetch-depth: 0
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v6
-
-      - name: Setup Node
-        uses: actions/setup-node@v7
+        uses: pnpm/setup@v3
         with:
-          registry-url: 'https://registry.npmjs.org'
-          node-version-file: '.node-version'
-          cache: pnpm
-
-      - name: Update npm
-        run: npm install -g npm@latest
+          version: '^12.0.0'
+          runtime: node@latest
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
