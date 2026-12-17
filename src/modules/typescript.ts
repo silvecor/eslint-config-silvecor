@@ -77,7 +77,6 @@ export function typescript(options: TypeScriptOptions = {}): FlatConfig[] {
       /// keep-sorted
       rules: {
         'default-param-last': 'off',
-        'no-loop-func': 'off',
         'ts/array-type': ['error', { default: 'array' }],
         'ts/ban-ts-comment': [
           'error',
@@ -106,7 +105,6 @@ export function typescript(options: TypeScriptOptions = {}): FlatConfig[] {
         'ts/no-extra-non-null-assertion': 'error',
         'ts/no-import-type-side-effects': 'warn',
         'ts/no-invalid-void-type': 'error',
-        'ts/no-loop-func': 'error',
         'ts/no-non-null-asserted-nullish-coalescing': 'error',
         'ts/no-require-imports': 'error',
         'ts/no-this-alias': ['error', { allowDestructuring: true }],
