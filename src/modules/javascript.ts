@@ -171,7 +171,6 @@ export function javascript(options: JavaScriptOptions = {}): FlatConfig[] {
         'e18e/prefer-timer-args': 'warn',
         'e18e/prefer-url-canparse': 'error',
         'unicorn/consistent-assert': 'error',
-        'unicorn/consistent-function-scoping': 'error',
         'unicorn/custom-error-definition': 'error',
         'unicorn/dom-node-dataset': 'error',
         'unicorn/error-message': 'warn',
