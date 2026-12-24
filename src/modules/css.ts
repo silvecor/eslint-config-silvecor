@@ -17,7 +17,6 @@ export function css(): FlatConfig[] {
       rules: {
         'css/no-duplicate-imports': 'error',
         'css/no-duplicate-keyframe-selectors': 'error',
-        'css/no-important': 'error',
         'css/no-invalid-named-grid-areas': 'error',
         'css/no-unmatchable-selectors': 'error',
         'cssicorn/no-declarations-after-nested-rules': 'error',
