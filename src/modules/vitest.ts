@@ -6,7 +6,7 @@ export function vitest(): FlatConfig[] {
   return [
     {
       name: 'silvecor/vitest',
-      files: [GlobTests],
+      files: GlobTests,
       plugins: {
         vitest: pluginVitest,
       },
