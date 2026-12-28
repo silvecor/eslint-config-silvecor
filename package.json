@@ -31,7 +31,8 @@
     "dev": "eslint-config-inspector --config eslint-inspector.config.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "release": "bumpp"
+    "release": "bumpp",
+    "test": "vitest run"
   },
   "peerDependencies": {
     "eslint": ">=10.4"
@@ -77,6 +78,8 @@
     "lefthook": "^2.2.4",
     "lint-staged": "^17.6.3",
     "tsdown": "^0.23.12",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   }
 }
